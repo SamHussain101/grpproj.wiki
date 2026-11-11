@@ -1,4 +1,4 @@
-Project Overview
+# Project Overview
 
 The BlueJ Telemetry Analytics Extension is a Java-based extension designed to collect and manage telemetry data generated during programming activities in the BlueJ Integrated Development Environment (IDE).
 
@@ -6,34 +6,34 @@ The extension monitors selected programming activities, including compilation ev
 
 The collected information can help provide insight into programming behaviour, development activity, compilation performance, and common programming errors.
 
-Project Objectives
+## Project Objectives
 
-Monitor compilation activities and outcomes.
+* Monitor compilation activities and outcomes.
 
-Record compilation errors and their associated line numbers.
+* Record compilation errors and their associated line numbers.
 
-Monitor completed method invocations and their outcomes.
+* Monitor completed method invocations and their outcomes.
 
-Record project and class lifecycle events.
+* Record project and class lifecycle events.
 
-Track Java editor interactions and editing activity.
+* Track Java editor interactions and editing activity.
 
-Store telemetry events using an asynchronous processing mechanism.
+* Store telemetry events using an asynchronous processing mechanism.
 
-Provide a summary of collected telemetry statistics.
+* Provide a summary of collected telemetry statistics.
 
-Technologies Used
+## Technologies Used
 
-Java
+* Java
 
-BlueJ Extensions API
+* BlueJ Extensions API
 
-JavaFX
+* JavaFX
 
-Apache Maven
+* Apache Maven
 
-JUnit 5 
+* JUnit 5 
 
-Repository
+## Repository
 
 https://github.com/SamHussain101/grpproj
