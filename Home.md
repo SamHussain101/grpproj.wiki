@@ -59,14 +59,6 @@ The main objectives are to:
 - PDF report generation.
 - Unit testing and quality assurance.
 
-### Excluded Features
-
-- Recording actual source code or typed content.
-- Tracking mouse clicks and debugger activity.
-- Capturing full console output.
-- Crash recovery and automatic restoration of telemetry data.
-- Continuous recording of activities unrelated to the project's objectives.
-
 ## 6. Technologies Used
 
 - **Java:** Main programming language.
