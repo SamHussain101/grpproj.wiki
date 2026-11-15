@@ -1,53 +1,103 @@
-# Project Overview
+# BlueJ Telemetry Analytics Extension
 
-The BlueJ Telemetry Analytics Extension is a Java-based extension designed to collect and manage telemetry data generated during programming activities in the BlueJ Integrated Development Environment (IDE).
+## 1. Project Overview
 
-The extension monitors selected programming activities, including compilation events, method invocations, project and class lifecycle events, and Java editor interactions.
+The BlueJ Telemetry Analytics Extension is a Java-based extension designed to collect and analyse user activity within the BlueJ IDE. It records events such as compilation, method execution, project activity, class changes, and editor activity.
 
-The collected information can help provide insight into programming behaviour, development activity, compilation performance, and common programming errors.
+The collected information can be used to understand development patterns and generate reports about a programming session.
 
-## Project Objectives
+## 2. Project Purpose
 
-* Monitor compilation activities and outcomes.
+The purpose of this project is to provide a telemetry system that monitors selected activities within BlueJ. It collects useful development information while avoiding the storage of actual source code.
 
-* Record compilation errors and their associated line numbers.
+The system is intended to help analyse programming activity, compilation results, errors, and execution behaviour.
 
-* Monitor completed method invocations and their outcomes.
+## 3. Team Members and Roles
 
-* Record project and class lifecycle events.
+### Samir Hussain
+- **Student ID:** 816039218
+- **Role:** Telemetry Data Collection
+- Responsible for collecting and processing telemetry events from BlueJ, including compilation, execution, project, class, and editor activity.
 
-* Track Java editor interactions and editing activity.
+### Gian Napoles
+- **Student ID:** 
+- **Role:** Data Formatting, JSON Export and PDF Reporting
+- Responsible for formatting collected telemetry data, exporting session information to JSON, and generating PDF reports.
 
-* Store telemetry events using an asynchronous processing mechanism.
+### Aaron Payne
+- **Student ID:** 
+- **Role:** Unit Testing and Quality Assurance
+- Responsible for developing unit tests, checking system functionality, and ensuring the reliability of the extension.
 
-* Provide a summary of collected telemetry statistics.
+## 4. Project Objectives
 
-## Technologies Used
+The main objectives are to:
 
-* Java
+1. Collect relevant development activity from the BlueJ IDE.
+2. Record compilation attempts, including successful and failed compilations.
+3. Capture available compilation error messages and line numbers.
+4. Monitor method execution outcomes.
+5. Track selected project, class, and editor activities.
+6. Record timestamps and relevant session information.
+7. Export collected information into a structured JSON file.
+8. Generate PDF reports containing useful statistics and charts.
+9. Minimise the effect of telemetry collection on BlueJ performance.
 
-* BlueJ Extensions API
+## 5. Project Scope
 
-* JavaFX
+### Included Features
 
-* Apache Maven
+- Compilation event tracking.
+- Compilation success and failure counts.
+- Available compilation error messages and line numbers.
+- Method invocation and execution outcomes.
+- Project opening and closing events.
+- Class state changes, renaming, and removal events.
+- Editor activity tracking without collecting source code.
+- Event timestamps and session statistics.
+- JSON data export.
+- PDF report generation.
+- Unit testing and quality assurance.
 
-* JUnit 5 
+### Excluded Features
 
-##Team Members
-<html>
-<body>
-<!--StartFragment-->
-Team Member | Student ID | Assigned Role
--- | -- | --
-Samir Hussain | 816039218 | Telemetry Data Collection
-Gian Napoles | To be added | Data Formatting, Export (JSON) and Reporting (PDF)
-Aaron Payne | To be added | Unit Testing and Quality Assurance (JUnit)
+- Recording actual source code or typed content.
+- Tracking mouse clicks and debugger activity.
+- Capturing full console output.
+- Crash recovery and automatic restoration of telemetry data.
+- Continuous recording of activities unrelated to the project's objectives.
 
-<!--EndFragment-->
-</body>
-</html>
+## 6. Technologies Used
 
-## Repository
+- **Java:** Main programming language.
+- **BlueJ Extensions API:** Connects the extension to the BlueJ IDE.
+- **Maven:** Project build and dependency management.
+- **JUnit:** Unit testing.
+- **Gson:** JSON data formatting and serialization.
+- **PDFBox:** PDF report generation.
 
-https://github.com/SamHussain101/grpproj
+## 7. System Architecture
+
+The extension uses an event-based architecture.
+
+1. **Event Listeners:** Monitor selected activities within BlueJ.
+2. **Event Buffer:** Temporarily stores collected events in a thread-safe queue.
+3. **Telemetry Worker:** Processes events in the background.
+4. **Telemetry Manager:** Stores events and calculates session statistics.
+5. **JSON Export:** Saves structured telemetry information.
+6. **PDF Reporting:** Presents session statistics and charts in a report.
+
+## 8. Expected Deliverables
+
+The project is expected to produce:
+
+- A functional BlueJ telemetry extension.
+- A system for collecting and processing telemetry events.
+- A JSON file containing session information and collected metrics.
+- A PDF report containing summary statistics and charts.
+- Unit tests and quality assurance results.
+- Project documentation.
+
+## 9. Conclusion
+
+The BlueJ Telemetry Analytics Extension aims to provide a simple and efficient way to collect and analyse programming activity within BlueJ. By dividing the work between telemetry collection, data export and reporting, and quality assurance, the team can develop and test the system in manageable sections.
