@@ -34,6 +34,20 @@ The collected information can help provide insight into programming behaviour, d
 
 * JUnit 5 
 
+##Team Members
+<html>
+<body>
+<!--StartFragment-->
+Team Member | Student ID | Assigned Role
+-- | -- | --
+Samir Hussain | 816039218 | Telemetry Data Collection
+Gian Napoles | To be added | Data Formatting, Export (JSON) and Reporting (PDF)
+Aaron Payne | To be added | Unit Testing and Quality Assurance (JUnit)
+
+<!--EndFragment-->
+</body>
+</html>
+
 ## Repository
 
 https://github.com/SamHussain101/grpproj
